@@ -1,8 +1,8 @@
 {
-  "name": "patchfirst-demo",
+  "name": "whichbump-demo",
   "version": "1.0.0",
   "private": true,
-  "description": "Deliberately outdated app used to demo PatchFirst. Do not deploy.",
+  "description": "Deliberately outdated app used to demo WhichBump. Do not deploy.",
   "main": "src/index.js",
   "dependencies": {
     "express": "4.17.1",
