@@ -1,0 +1,17 @@
+{
+  "name": "patchfirst-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deliberately outdated app used to demo PatchFirst. Do not deploy.",
+  "main": "src/index.js",
+  "dependencies": {
+    "express": "4.17.1",
+    "jsonwebtoken": "8.5.1",
+    "lodash": "4.17.15",
+    "axios": "0.21.0",
+    "moment": "2.29.1"
+  },
+  "devDependencies": {
+    "mocha": "8.2.0"
+  }
+}
